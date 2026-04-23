@@ -1,0 +1,48 @@
+C:\Users\arbp1\Downloads\BlogCore\BlogCore.Models\bin\Debug\net8.0\BlogCore.Models.deps.json
+C:\Users\arbp1\Downloads\BlogCore\BlogCore.Models\bin\Debug\net8.0\BlogCore.Models.dll
+C:\Users\arbp1\Downloads\BlogCore\BlogCore.Models\bin\Debug\net8.0\BlogCore.Models.pdb
+C:\Users\arbp1\Downloads\BlogCore\BlogCore.Models\obj\Debug\net8.0\BlogCore.Models.csproj.AssemblyReference.cache
+C:\Users\arbp1\Downloads\BlogCore\BlogCore.Models\obj\Debug\net8.0\BlogCore.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arbp1\Downloads\BlogCore\BlogCore.Models\obj\Debug\net8.0\BlogCore.Models.AssemblyInfoInputs.cache
+C:\Users\arbp1\Downloads\BlogCore\BlogCore.Models\obj\Debug\net8.0\BlogCore.Models.AssemblyInfo.cs
+C:\Users\arbp1\Downloads\BlogCore\BlogCore.Models\obj\Debug\net8.0\BlogCore.Models.csproj.CoreCompileInputs.cache
+C:\Users\arbp1\Downloads\BlogCore\BlogCore.Models\obj\Debug\net8.0\BlogCore.Models.dll
+C:\Users\arbp1\Downloads\BlogCore\BlogCore.Models\obj\Debug\net8.0\refint\BlogCore.Models.dll
+C:\Users\arbp1\Downloads\BlogCore\BlogCore.Models\obj\Debug\net8.0\BlogCore.Models.pdb
+C:\Users\arbp1\Downloads\BlogCore\BlogCore.Models\obj\Debug\net8.0\ref\BlogCore.Models.dll
+C:\Users\arbp1\OneDrive\Desktop\BlogCore\BlogCore.Models\bin\Debug\net8.0\BlogCore.Models.deps.json
+C:\Users\arbp1\OneDrive\Desktop\BlogCore\BlogCore.Models\bin\Debug\net8.0\BlogCore.Models.dll
+C:\Users\arbp1\OneDrive\Desktop\BlogCore\BlogCore.Models\bin\Debug\net8.0\BlogCore.Models.pdb
+C:\Users\arbp1\OneDrive\Desktop\BlogCore\BlogCore.Models\obj\Debug\net8.0\BlogCore.Models.csproj.AssemblyReference.cache
+C:\Users\arbp1\OneDrive\Desktop\BlogCore\BlogCore.Models\obj\Debug\net8.0\BlogCore.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arbp1\OneDrive\Desktop\BlogCore\BlogCore.Models\obj\Debug\net8.0\BlogCore.Models.AssemblyInfoInputs.cache
+C:\Users\arbp1\OneDrive\Desktop\BlogCore\BlogCore.Models\obj\Debug\net8.0\BlogCore.Models.AssemblyInfo.cs
+C:\Users\arbp1\OneDrive\Desktop\BlogCore\BlogCore.Models\obj\Debug\net8.0\BlogCore.Models.csproj.CoreCompileInputs.cache
+C:\Users\arbp1\OneDrive\Desktop\BlogCore\BlogCore.Models\obj\Debug\net8.0\BlogCore.Models.dll
+C:\Users\arbp1\OneDrive\Desktop\BlogCore\BlogCore.Models\obj\Debug\net8.0\refint\BlogCore.Models.dll
+C:\Users\arbp1\OneDrive\Desktop\BlogCore\BlogCore.Models\obj\Debug\net8.0\BlogCore.Models.pdb
+C:\Users\arbp1\OneDrive\Desktop\BlogCore\BlogCore.Models\obj\Debug\net8.0\ref\BlogCore.Models.dll
+C:\Users\HP\Desktop\BlogCore\BlogCore\BlogCore.Models\bin\Debug\net8.0\BlogCore.Models.deps.json
+C:\Users\HP\Desktop\BlogCore\BlogCore\BlogCore.Models\bin\Debug\net8.0\BlogCore.Models.dll
+C:\Users\HP\Desktop\BlogCore\BlogCore\BlogCore.Models\bin\Debug\net8.0\BlogCore.Models.pdb
+C:\Users\HP\Desktop\BlogCore\BlogCore\BlogCore.Models\obj\Debug\net8.0\BlogCore.Models.csproj.AssemblyReference.cache
+C:\Users\HP\Desktop\BlogCore\BlogCore\BlogCore.Models\obj\Debug\net8.0\BlogCore.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Desktop\BlogCore\BlogCore\BlogCore.Models\obj\Debug\net8.0\BlogCore.Models.AssemblyInfoInputs.cache
+C:\Users\HP\Desktop\BlogCore\BlogCore\BlogCore.Models\obj\Debug\net8.0\BlogCore.Models.AssemblyInfo.cs
+C:\Users\HP\Desktop\BlogCore\BlogCore\BlogCore.Models\obj\Debug\net8.0\BlogCore.Models.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\BlogCore\BlogCore\BlogCore.Models\obj\Debug\net8.0\BlogCore.Models.dll
+C:\Users\HP\Desktop\BlogCore\BlogCore\BlogCore.Models\obj\Debug\net8.0\refint\BlogCore.Models.dll
+C:\Users\HP\Desktop\BlogCore\BlogCore\BlogCore.Models\obj\Debug\net8.0\BlogCore.Models.pdb
+C:\Users\HP\Desktop\BlogCore\BlogCore\BlogCore.Models\obj\Debug\net8.0\ref\BlogCore.Models.dll
+C:\Users\HP\Documents\Proyectos Programación\BlogCore\BlogCore\BlogCore.Models\bin\Debug\net8.0\BlogCore.Models.deps.json
+C:\Users\HP\Documents\Proyectos Programación\BlogCore\BlogCore\BlogCore.Models\bin\Debug\net8.0\BlogCore.Models.dll
+C:\Users\HP\Documents\Proyectos Programación\BlogCore\BlogCore\BlogCore.Models\bin\Debug\net8.0\BlogCore.Models.pdb
+C:\Users\HP\Documents\Proyectos Programación\BlogCore\BlogCore\BlogCore.Models\obj\Debug\net8.0\BlogCore.Models.csproj.AssemblyReference.cache
+C:\Users\HP\Documents\Proyectos Programación\BlogCore\BlogCore\BlogCore.Models\obj\Debug\net8.0\BlogCore.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Documents\Proyectos Programación\BlogCore\BlogCore\BlogCore.Models\obj\Debug\net8.0\BlogCore.Models.AssemblyInfoInputs.cache
+C:\Users\HP\Documents\Proyectos Programación\BlogCore\BlogCore\BlogCore.Models\obj\Debug\net8.0\BlogCore.Models.AssemblyInfo.cs
+C:\Users\HP\Documents\Proyectos Programación\BlogCore\BlogCore\BlogCore.Models\obj\Debug\net8.0\BlogCore.Models.csproj.CoreCompileInputs.cache
+C:\Users\HP\Documents\Proyectos Programación\BlogCore\BlogCore\BlogCore.Models\obj\Debug\net8.0\BlogCore.Models.dll
+C:\Users\HP\Documents\Proyectos Programación\BlogCore\BlogCore\BlogCore.Models\obj\Debug\net8.0\refint\BlogCore.Models.dll
+C:\Users\HP\Documents\Proyectos Programación\BlogCore\BlogCore\BlogCore.Models\obj\Debug\net8.0\BlogCore.Models.pdb
+C:\Users\HP\Documents\Proyectos Programación\BlogCore\BlogCore\BlogCore.Models\obj\Debug\net8.0\ref\BlogCore.Models.dll

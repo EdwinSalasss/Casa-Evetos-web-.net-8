@@ -1,0 +1,85 @@
+﻿@model BlogCore.Models.ViewModels.EventoVM
+
+@{
+    ViewData["Title"] = "Editar Evento";
+}
+
+<br />
+<br />
+<h3 class="text-center">Editar Evento</h3>
+<form method="post" asp-action="Edit">
+
+    <input type="hidden" asp-for="Evento.Id" />
+
+    <div class="row px-2 offset-1 border">
+        <div asp-validation-summary="All" class="text-danger"></div>
+
+        <div class="col-10 offset-1 mt-4">
+            <div class="form-group row">
+                <div class="col-4">
+                    <label asp-for="Evento.Nombre"></label>
+                </div>
+                <div class="col-8">
+                    <input asp-for="Evento.Nombre" class="form-control" placeholder="Ingresa el nombre" />
+                    <span asp-validation-for="Evento.Nombre" class="text-danger"></span>
+                </div>
+            </div>
+
+            <br />
+
+            <div class="form-group row">
+                <div class="col-4">
+                    <label for="TipoEvento">TipoEvento</label>
+                </div>
+                <div class="col-8">
+                    @Html.DropDownListFor(m => m.Evento.TipoEventoId, Model.ListaTipoEvento,
+                             "-Por favor seleccione un tipo de evento-", new { @class = "form-control" })
+                    <span asp-validation-for="Evento.TipoEventoId" class="text-danger"></span>
+                </div>
+            </div>
+
+            <br />
+
+            <div class="form-group row">
+                <div class="col-4">
+                    <label asp-for="Evento.Descripcion"></label>
+                </div>
+                <div class="col-8">
+                    <textarea asp-for="Evento.Descripcion" class="form-control" style="height: 300px;"></textarea>
+                    <span asp-validation-for="Evento.Descripcion" class="text-danger"></span>
+                </div>
+            </div>
+
+            <br />
+
+            <div class="row">
+                <div class="col">
+                    <button type="submit" class="btn btn-primary form-control">Editar Evento</button>
+                </div>
+                &nbsp;
+                <div class="col">
+                    <a asp-action="Index" class="btn btn-success form-control">Volver atras</a>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</form>
+
+@section Scripts {
+    @{
+        <partial name="_ValidationScriptsPartial" />
+    }
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tinymce/7.6.1/tinymce.min.js" integrity="sha512-bib7srucEhHYYWglYvGY+EQb0JAAW0qSOXpkPTMgCgW8eLtswHA/K4TKyD4+FiXcRHcy8z7boYxk0HTACCTFMQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script>
+        tinymce.init({
+            selector: 'textarea',
+            plugins: 'lists',
+            menubar: 'file edit format'
+        });
+    </script>
+}
+
+
